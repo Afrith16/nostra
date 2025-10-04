@@ -1,0 +1,487 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+/* main menu  */
+.div__main {
+    padding: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: black;
+    color: rgb(239, 243, 242);
+    font-weight: bold;
+}
+
+.nav__main {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding: 15px;
+    position: sticky;
+    top: 0px;
+    z-index: 6;
+    background-color: white;
+}
+
+.nav__h1 {
+    font-weight: bolder;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.nav__para {
+    display: flex;
+    gap: 40px;
+}
+
+.nav__para i {
+    display: none;
+}
+
+.nav__para a:hover {
+    color: gray;
+    border-bottom: gray solid 1px;
+    cursor: pointer;
+}
+
+/* nav bar  */
+.menu__slide {
+    background-color: #181C24;
+    color: white;
+    padding: 25px;
+    width: 250px;
+    height: 500px;
+    position: absolute;
+    bottom: -70px;
+    left: -150%;
+    z-index: 10;
+}
+
+.menu__slide a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+}
+
+.menu__slide a:hover {
+    color: gray;
+    border-bottom: gray solid 1px;
+    cursor: pointer;
+
+}
+
+/* style  */
+.body-container {
+    padding: 0%;
+    margin: 0%;
+    box-shadow: border-box;
+    background-color: whitesmoke;
+}
+
+.container {
+    min-height: 60vh;
+    width: 97%;
+    border: 3px solid gray;
+    margin: 48px auto;
+    border-radius: 10px;
+    box-shadow: 10px 10px 35px rgba(0, 0, 0, 0.6);
+    position: relative;
+    background: url(img-1.webp) center/cover fixed;
+}
+
+.btn-left {
+    position: absolute;
+    top: 50%;
+    left: 7%;
+    background-color: white;
+    padding: 15px;
+    border-radius: 100px;
+    transform: translateY(calc(-50%));
+    cursor: pointer;
+    z-index: 5;
+}
+
+.btn-right {
+    position: absolute;
+    top: 50%;
+    right: 7%;
+    background-color: white;
+    padding: 15px;
+    border-radius: 100px;
+    transform: translateY(calc(-50%));
+    cursor: pointer;
+    z-index: 5;
+}
+
+.collect {
+    position: absolute;
+    top: 50%;
+    left: 28%;
+    text-align: center;
+    transform: translateY(calc(-50%));
+    cursor: pointer;
+    color: white;
+    z-index: 2;
+}
+
+.collect h1 {
+    font-size: 3rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bolder;
+}
+
+.collect h4 {
+    padding-top: 7px;
+    padding-bottom: 7px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bolder;
+}
+
+.collect button {
+    padding: 14px;
+    border-radius: 1rem;
+    cursor: pointer;
+    border: 1px solid black;
+}
+
+/* brand */
+
+.div__mainbrand {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin: 4rem auto;
+}
+
+.div__mainbrand p {
+    margin-top: 10px;
+    font-size: 1.5rem;
+}
+
+/* customber */
+
+.div__custom {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding: 2rem;
+}
+
+.div__custom h1 {
+    font-size: 2.3rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.div__custom p {
+    font-size: 1.3rem;
+}
+
+.div__custom {
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.div__custom h1 {
+    width: 100%;
+}
+
+.div__custom p {
+    width: 100%;
+}
+
+.div__mainmsg {
+    display: flex;
+    gap: 10px;
+    justify-content: space-evenly;
+    margin: 20px;
+    align-items: baseline;
+}
+
+.div__submsg {
+    width: 20%;
+    background-color: whitesmoke;
+    padding: 25px;
+}
+
+.div__submsg p {
+    padding-top: 10px;
+}
+
+.div__mainmsg h3 {
+    padding-top: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.main__arr {
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: baseline;
+    margin: 25px;
+
+}
+
+.sub__arr img {
+    opacity: 0.5;
+    border-radius: 15px;
+    height: 350px;
+}
+
+.sub__arr button {
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+    position: relative;
+    bottom: 110px;
+    left: 90px;
+
+}
+
+/* wanted  */
+
+.main--wan {
+    display: flex;
+    overflow-x: auto;
+    gap: 70px;
+    margin: 20px;
+}
+
+.sub--wan img {
+    height: 270px;
+    border-radius: 20px;
+}
+
+.sub--wan p {
+    background-color: red;
+    padding: 10px;
+    color: white;
+    width: 45px;
+    border-radius: 15px;
+    font-size: 1.5rem;
+    height: fit-content;
+    position: relative;
+    bottom: 273px;
+    text-align: center;
+}
+
+.sub--wan i {
+    cursor: pointer;
+    position: relative;
+    bottom: 50px;
+}
+
+.item--wan {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.main--wan::-webkit-scrollbar {
+    width: 0;
+}
+
+/* offer */
+
+.off--main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #181C24;
+    color: white;
+    padding: 25px;
+    margin: 25px;
+    overflow: auto;
+}
+
+.off--sub img {
+    height: 300px;
+}
+
+.off--sub1 h1 {
+    font-size: 4rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-bottom: 10px;
+}
+
+.off--sub1 h3 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-bottom: 10px;
+}
+
+.off--sub1 button {
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+    border: none;
+
+}
+
+/* letter  */
+.div--let {
+    text-align: center;
+    padding: 20px;
+}
+
+.div--let h1,
+input,
+button {
+    margin-bottom: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.div--let p {
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.div--let button {
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 10px;
+    border: none;
+}
+
+.div--let input {
+    width: 60%;
+    position: relative;
+    z-index: 9;
+    height: 30px;
+}
+
+/* profile */
+.div--pro {
+    background-color: #181C24;
+    padding: 20px;
+    color: white;
+}
+
+.div--media {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.div--pro h1,
+p {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.div--pro p {
+    margin-top: 20px;
+    font-size: 1.5rem;
+}
+.div--pro a{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.div--pro i{
+    cursor: pointer;
+}
+
+
+@media screen and (max-width:600px) {
+      .nav__main{
+        align-items: center;
+    }
+    .nav__para a {
+        display: none;
+    }
+
+    .nav__para i {
+        display: block;
+    }
+
+    .div__mainbrand {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .div__mainmsg {
+        flex-direction: column;
+    }
+
+    .div__submsg {
+        width: 85%;
+    }
+
+    .div__subarr img {
+        width: 90%;
+        opacity: 0.5;
+        border-radius: 20px;
+        margin: 10px;
+    }
+
+    .main__arr {
+        flex-wrap: wrap;
+    }
+
+    .off--main {
+        flex-direction: column;
+    }
+
+    .off--sub img {
+        height: 150px;
+    }
+
+    .off--sub1 button {
+        position: relative;
+        left: 100px;
+        transform: translateX(calc(-100px));
+    }
+
+    .div--let button {
+        position: relative;
+        left: 100px;
+        transform: translateX(calc(-100px));
+    }
+    .off--sub1 h1{
+        font-size: 2rem;
+    }
+}
+
+
+
+@media screen and (max-width:768px) {
+
+    .collect h1,
+    h4,
+    button {
+        position: relative;
+        right: 100px;
+    }
+
+    .collect button {
+        position: relative;
+        right: 100px;
+    }
+
+    .main__arr {
+        flex-wrap: wrap;
+    }
+
+    .off--main {
+        flex-direction: column;
+    }
+
+    .off--sub1 button {
+        position: relative;
+        left: 100px;
+        transform: translateX(calc(-100px));
+    }
+
+    .div--let button {
+        position: relative;
+        left: 100px;
+        transform: translateX(calc(-100px));
+    }
+}

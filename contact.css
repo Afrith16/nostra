@@ -1,0 +1,108 @@
+.div--con {
+    background-color: #181C24;
+    color: white;
+    padding: 20px;
+    width: 65%;
+    margin: 3rem auto;
+    border-radius: 15px;
+}
+*{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+/* nav bar  */
+.menu__slide {
+    background-color: #181C24;
+    color: white;
+    padding: 25px;
+    width: 300px;
+    height: 500px;
+    position: absolute;
+    bottom: -20px;
+    left: -150%;
+    z-index: 10;
+}
+
+.div--con input {
+    width: 100%;
+    height: 40px;
+}
+
+.div--con input:focus {
+    outline: none;
+}
+
+.div--con p {
+    padding-bottom: 15px;
+}
+
+.div--con button {
+    padding: 10px;
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+.name , .mail , .msg{
+    font-size: .8.2rem;
+    display: none;
+    color: red;
+}
+
+
+/* letter  */
+.div--let {
+    text-align: center;
+    padding: 20px;
+}
+
+.div--let h1,
+input,
+button {
+    margin-bottom: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.div--let p {
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.div--let button {
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 10px;
+    border: none;
+}
+
+.div--let input {
+    width: 60%;
+    position: relative;
+    z-index: 9;
+    height: 30px;
+}
+
+
+@media screen and (max-width:600px) {
+      .nav__main{
+        align-items: center;
+    }
+    .div--con button {
+        position: relative;
+        left: 1px;
+        transform: translateX(calc(-1px));
+    }
+    .div--con{
+        width: 90%;
+    }
+}
+
+@media screen and (max-width:768px) {
+    .div--con button {
+        position: relative;
+        left: 1px;
+        transform: translateX(calc(-1px));
+    }
+}
